@@ -1,6 +1,6 @@
 ## About
-* [Home](https://github.com/zhb896579388/CampusApp/wiki/home)
+* [[Home]]
 ## Project
-* [Progress](https://github.com/zhb896579388/CampusApp/wiki/progress)
+* [[Progress]]
 ## Help
 * [How to Get Android API Docs](https://github.com/zhb896579388/CampusApp/wiki/AndroidAPI)
