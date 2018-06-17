@@ -12,7 +12,7 @@
 * [实验楼 TCP/IP网络协议基础](https://www.shiyanlou.com/courses/98)
 * [实验楼 wireshark网络分析实战](https://www.shiyanlou.com/courses/288)
 * [Fiddler抓包基础知识](https://www.cnblogs.com/miantest/p/7289694.html)
-* [抓包分析和模拟用户登录](http://g8.baidu.com/feed/data/landingpage?s_type=news&dsp=wise&nid=12652755566738326707&p_from=4)
+* [抓包分析和模拟用户登录](http://www.datalearner.com/blog/1051509365677137)
 ## Doc
 * [Android Developer](https://developer.android.com/docs/)
 * [Android Doc](http://www.android-doc.com/guide/components/fundamentals.html)
