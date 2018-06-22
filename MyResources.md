@@ -10,3 +10,5 @@
       2023-2268|打开课表
       2255|返回课表HTML信息
       2225|请求课表内容
+* wireshark 筛选:
+    * `http.request.method==POST`  筛选POST请求
