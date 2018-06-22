@@ -1,0 +1,18 @@
+# Study Resources
+## [菜鸟教程](http://www.runoob.com/)
+* [正则表达式](http://www.runoob.com/regexp/regexp-tutorial.html)
+* [Java教程](http://www.runoob.com/java/java-tutorial.html)
+* [Android简要教程](http://www.runoob.com/android/android-tutorial.html)
+* [Android基础入门教程](http://www.runoob.com/w3cnote/android-tutorial-intro.html)
+## [实验楼](https://www.shiyanlou.com/)
+* [Github 快速上手实战教程](https://www.shiyanlou.com/courses/868)
+* [Git 实战教程](https://www.shiyanlou.com/courses/4)
+## 计算机网络
+* [HTTP协议详解](http://www.cnblogs.com/li0803/archive/2008/11/03/1324746.html)
+* [实验楼 TCP/IP网络协议基础](https://www.shiyanlou.com/courses/98)
+* [实验楼 wireshark网络分析实战](https://www.shiyanlou.com/courses/288)
+* [Fiddler抓包基础知识](https://www.cnblogs.com/miantest/p/7289694.html)
+* [抓包分析和模拟用户登录](http://www.datalearner.com/blog/1051509365677137)
+## Doc
+* [Android Developer](https://developer.android.com/docs/)
+* [Android Doc](http://www.android-doc.com/guide/components/fundamentals.html)
