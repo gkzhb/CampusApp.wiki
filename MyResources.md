@@ -1,6 +1,7 @@
 ## Note the message about files in [MyResources](https://github.com/zhb896579388/CampusApp/tree/master/MyResources)
 ### jwfw.pcapng
-* 用`wireshark`打开,在筛选中输入`http`来筛选出http协议的包,右键`Follow`->`Http Stream`可查看这个TCP连接的所有包
+* 用 `wireshark` 打开,在筛选中输入 `http` 来筛选出http协议的包,右键 `Follow` -> `Http Stream` 可查看这个TCP连接的所有包
+    > 注：默认的 ASCII 编码不能查看中文，只会显示乱码或者点，改为 UTF-8 编码才可正确显示中文
 * 数据说明:
 
     * No. |数据信息
