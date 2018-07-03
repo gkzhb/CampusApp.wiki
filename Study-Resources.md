@@ -26,3 +26,4 @@
 ## Android
 * [Android Room](https://codelabs.developers.google.com/codelabs/android-room-with-a-view/index.html?index=..%2F..%2Findex#0)
 * [App Architecture](https://developer.android.com/jetpack/docs/guide)
+* [Android Architecture Components](https://developer.android.com/topic/libraries/architecture/)
