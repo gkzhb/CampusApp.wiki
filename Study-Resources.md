@@ -22,5 +22,7 @@
 
 ## 线程
 * [Android 线程和线程池](https://juejin.im/entry/593109e72f301e005830cd76)
+
 ## Android
 * [Android Room](https://codelabs.developers.google.com/codelabs/android-room-with-a-view/index.html?index=..%2F..%2Findex#0)
+* [App Architecture](https://developer.android.com/jetpack/docs/guide)
