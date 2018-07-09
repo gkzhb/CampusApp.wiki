@@ -23,7 +23,7 @@
 ## Git & GitHub
 * [GitHub Markdown Grammer](https://guides.github.com/features/mastering-markdown/) 
     > 即 `.md` 文件语法格式
-* [Git 入门基本命令](http://note.youdao.com/noteshare?id=24993495153ed19d7454f915bb09dd1b)
+* [Git 入门基本命令](http://note.youdao.com/noteshare?id=e8d412a816bd822b3c631522afed0431)
 * [Github 快速上手实战教程](https://www.shiyanlou.com/courses/868)
 * [Git 实战教程](https://www.shiyanlou.com/courses/4)
 
