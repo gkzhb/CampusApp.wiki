@@ -1,5 +1,6 @@
 **Project Management**
 * [[Progress]]
+* [[Server]]
 * [[Dependency]]
 * [Code Explaination](https://github.com/zhb896579388/CampusApp/wiki/MyResources)
 
