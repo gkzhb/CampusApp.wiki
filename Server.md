@@ -4,9 +4,9 @@ This page is about the server of App and communication between client and server
 
 ## Database
 
-Descriptions are [here](Database.md)
+Descriptions are [Here](https://github.com/gkzhb/CampusApp/wiki/Database).
 
 ## Protocals
 
-Descriptions are [here](Communicate.md)
+Descriptions are [Here](https://github.com/gkzhb/CampusApp/wiki/Communicate).
 
